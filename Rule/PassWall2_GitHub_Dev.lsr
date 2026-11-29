@@ -1,0 +1,41 @@
+# PassWall2 GitHub_Dev 开发平台分流规则（GitLab / Docker / npm / Homebrew / Go / Rust）
+# RuleCount: 29
+# Updated: 2026-11-29
+
+# PassWall2 GitHub_Dev 补充（配合 GitHub.lsr）
+# > gitlab
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net
+DOMAIN-SUFFIX,gitlab-static.net
+# > docker
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN-SUFFIX,compose-spec.io
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,dockerstatic.com
+# > npmjs
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
+# > homebrew
+DOMAIN,homebrew.bintray.com
+DOMAIN-SUFFIX,brew.sh
+# > golang
+DOMAIN-SUFFIX,go-lang.com
+DOMAIN-SUFFIX,go-lang.net
+DOMAIN-SUFFIX,go-lang.org
+DOMAIN-SUFFIX,go.dev
+DOMAIN-SUFFIX,godoc.org
+DOMAIN-SUFFIX,golang.com
+DOMAIN-SUFFIX,golang.net
+DOMAIN-SUFFIX,golang.org
+# > rust
+DOMAIN-SUFFIX,rust-lang.org
+DOMAIN-SUFFIX,rustup.rs
+DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,docs.rs
+# > extra
+DOMAIN-SUFFIX,ghcr.io
