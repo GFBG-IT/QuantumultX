@@ -9,8 +9,8 @@
 #!type = normal
 [Host]
 # > iOS / Apple 下载加速（CNAME 改写）
-updates.cdn-apple.com = updates.g.aaplimg.com
-iosapps.itunes.apple.com = iosapps.itunes.g.aaplimg.com
+updates.cdn-apple.com = updates.g.aaplimg.com, server=119.29.29.29
+iosapps.itunes.apple.com = iosapps.itunes.g.aaplimg.com, server=119.29.29.29
 # > Apple 国内 CDN 加速（腾讯 DNS）
 apple.com = server:119.29.29.29
 *.apple.com = server:119.29.29.29
