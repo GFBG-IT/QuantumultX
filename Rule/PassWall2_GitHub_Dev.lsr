@@ -1,6 +1,6 @@
 # PassWall2 GitHub_Dev 开发平台分流规则（GitLab / Docker / npm / Homebrew / Go / Rust）
-# RuleCount: 29
-# Updated: 2026-11-29
+# RuleCount: 25
+# Updated: 2026-12-01
 
 # PassWall2 GitHub_Dev 补充（配合 GitHub.lsr）
 # > gitlab
@@ -16,10 +16,6 @@ DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,dockerstatic.com
-# > npmjs
-DOMAIN-SUFFIX,npm.community
-DOMAIN-SUFFIX,npmjs.com
-DOMAIN-SUFFIX,npmjs.org
 # > homebrew
 DOMAIN,homebrew.bintray.com
 DOMAIN-SUFFIX,brew.sh
@@ -37,5 +33,3 @@ DOMAIN-SUFFIX,rust-lang.org
 DOMAIN-SUFFIX,rustup.rs
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,docs.rs
-# > extra
-DOMAIN-SUFFIX,ghcr.io
