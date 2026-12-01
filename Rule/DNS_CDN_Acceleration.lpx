@@ -4,14 +4,16 @@
 #!homepage = https://github.com/GFBG-IT/QuantumultX/tree/main/Rule
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
 #!loon_version = 3.5.2(996)
-#!date = 2026-11-29
+#!date = 2026-12-01
 #!tag = DNS, CDN
 #!type = normal
+
 [Host]
-# > iOS / Apple 下载加速（CNAME 改写）
+# > iOS / Apple 下载加速（CNAME 改写，同 OxiDNS redirect.txt）
 updates.cdn-apple.com = updates.g.aaplimg.com, server=119.29.29.29
 iosapps.itunes.apple.com = iosapps.itunes.g.aaplimg.com, server=119.29.29.29
-# > Apple 国内 CDN 加速（腾讯 DNS）
+
+# > Apple 国内 CDN 加速（腾讯 DNS，同 OxiDNS forward_tencent）
 apple.com = server:119.29.29.29
 *.apple.com = server:119.29.29.29
 *.icloud.com = server:119.29.29.29
@@ -26,7 +28,8 @@ apple.com = server:119.29.29.29
 *.apple-dns.net = server:119.29.29.29
 *.apple-mapkit.com = server:119.29.29.29
 *.me.com = server:119.29.29.29
-# > Microsoft 国内 CDN 加速（腾讯 DNS）
+
+# > Microsoft 国内 CDN 加速（腾讯 DNS，同 OxiDNS microsoft_cdn）
 *.windowsupdate.com = server:119.29.29.29
 *.delivery.mp.microsoft.com = server:119.29.29.29
 *.officecdn.microsoft.com = server:119.29.29.29
@@ -40,7 +43,8 @@ apple.com = server:119.29.29.29
 *.live.cn = server:119.29.29.29
 *.msftconnecttest.com = server:119.29.29.29
 *.msftncsi.com = server:119.29.29.29
-# > Google 国内 GGC / 静态资源加速（腾讯 DNS）
+
+# > Google 国内 GGC / 静态资源加速（腾讯 DNS，同 OxiDNS google_cdn）
 dl.google.com = server:119.29.29.29
 dl.l.google.com = server:119.29.29.29
 tools.google.com = server:119.29.29.29
@@ -51,12 +55,14 @@ fonts.googleapis.com = server:119.29.29.29
 fonts.gstatic.com = server:119.29.29.29
 www.gstatic.com = server:119.29.29.29
 redirector.gvt1.com = server:119.29.29.29
+
 # > BiliBili UPOS 镜像分流加速
 upos-sz-mirrorali*.bilivideo.com = server:223.5.5.5
 upos-sz-mirrorcos*.bilivideo.com = server:119.29.29.29
 upos-sz-upcdntx*.bilivideo.com = server:119.29.29.29
 upos-sz-mirrorbos.bilivideo.com = server:180.76.76.76
 upos-sz-upcdnbd*.bilivideo.com = server:180.76.76.76
+
 # > 政务 / 教育网 & 局域网本地域名
 *.gov.cn = server:119.29.29.29
 *.edu.cn = server:119.29.29.29
@@ -64,7 +70,8 @@ upos-sz-upcdnbd*.bilivideo.com = server:180.76.76.76
 *.local = server:system
 *.localdomain = server:system
 *.home.arpa = server:system
-# > 公共加密 DNS 
+
+# > 公共加密 DNS 钉扎（DH-Team 保留在主配置 [Host] 防依赖插件自举）
 dns.google = 8.8.8.8
 dns64.dns.google = 2001:4860:4860::6464
 cloudflare-dns.com = 104.16.249.249
@@ -73,7 +80,8 @@ one.one.one.one = 1.1.1.1
 dns.alidns.com = 223.5.5.5
 doh.pub = 1.12.12.12
 dot.pub = 1.12.12.12
-# > Firebase Cloud Messaging (FCM) 
+
+# > Firebase Cloud Messaging (FCM) 钉扎
 talk.google.com = 108.177.125.188
 mtalk.google.com = 108.177.125.188
 alt1-mtalk.google.com = 3.3.3.3
@@ -84,6 +92,7 @@ alt5-mtalk.google.com = 3.3.3.3
 alt6-mtalk.google.com = 3.3.3.3
 alt7-mtalk.google.com = 74.125.200.188
 alt8-mtalk.google.com = 3.3.3.3
+
 # > IPv6 本机
 ip6-localhost = ::1
 ip6-loopback = ::1
