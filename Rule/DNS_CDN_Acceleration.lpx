@@ -9,11 +9,11 @@
 #!type = normal
 
 [Host]
-# > iOS / Apple 下载加速（CNAME 改写，同 OxiDNS redirect.txt）
+# > iOS / Apple 下载加速（CNAME 改写）
 updates.cdn-apple.com = updates.g.aaplimg.com, server=119.29.29.29
 iosapps.itunes.apple.com = iosapps.itunes.g.aaplimg.com, server=119.29.29.29
 
-# > Apple 国内 CDN 加速（腾讯 DNS，同 OxiDNS forward_tencent）
+# > Apple 国内 CDN 加速（腾讯 DNS）
 apple.com = server:119.29.29.29
 *.apple.com = server:119.29.29.29
 *.icloud.com = server:119.29.29.29
@@ -29,7 +29,7 @@ apple.com = server:119.29.29.29
 *.apple-mapkit.com = server:119.29.29.29
 *.me.com = server:119.29.29.29
 
-# > Microsoft 国内 CDN 加速（腾讯 DNS，同 OxiDNS microsoft_cdn）
+# > Microsoft 国内 CDN 加速（腾讯 DNS）
 *.windowsupdate.com = server:119.29.29.29
 *.delivery.mp.microsoft.com = server:119.29.29.29
 *.officecdn.microsoft.com = server:119.29.29.29
@@ -44,7 +44,7 @@ apple.com = server:119.29.29.29
 *.msftconnecttest.com = server:119.29.29.29
 *.msftncsi.com = server:119.29.29.29
 
-# > Google 国内 GGC / 静态资源加速（腾讯 DNS，同 OxiDNS google_cdn）
+# > Google 国内 GGC / 静态资源加速（腾讯 DNS）
 dl.google.com = server:119.29.29.29
 dl.l.google.com = server:119.29.29.29
 tools.google.com = server:119.29.29.29
@@ -71,7 +71,7 @@ upos-sz-upcdnbd*.bilivideo.com = server:180.76.76.76
 *.localdomain = server:system
 *.home.arpa = server:system
 
-# > 公共加密 DNS 钉扎（DH-Team 保留在主配置 [Host] 防依赖插件自举）
+# > 公共加密 DNS 钉扎
 dns.google = 8.8.8.8
 dns64.dns.google = 2001:4860:4860::6464
 cloudflare-dns.com = 104.16.249.249
