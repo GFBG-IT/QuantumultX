@@ -1,5 +1,7 @@
-# RuleCount: 321
-# Updated: 2026-11-29
+# PassWall2 Reject 分流规则（PCDN / 追踪拦截，不含 geosite 广告）
+# RuleCount: 311
+# Updated: 2026-12-01
+
 # 1. 网心科技 / 迅雷系
 DOMAIN-SUFFIX,onethingpcs.com
 DOMAIN-SUFFIX,xycdn.com
@@ -11,9 +13,6 @@ DOMAIN-SUFFIX,starrydyn.com
 DOMAIN-SUFFIX,comfylink.com
 DOMAIN-SUFFIX,kuiniuca.com
 DOMAIN-SUFFIX,down.sandai.net
-DOMAIN-SUFFIX,hub.p2p.xunlei.com
-DOMAIN-SUFFIX,p2p.xunlei.com
-DOMAIN-SUFFIX,pcdn.cloud.xunlei.com
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,88cdn.com
 DOMAIN-SUFFIX,p2cdn.com
@@ -23,7 +22,6 @@ DOMAIN-SUFFIX,images-cluster.xycloud.com
 # 2. 腾讯系
 DOMAIN-SUFFIX,p.tencentmusic.com
 DOMAIN-SUFFIX,vlivep2p.tc.qq.com
-DOMAIN-SUFFIX,musicps.p2p.qq.com
 DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,p2p.vod.v.qq.com
 DOMAIN-SUFFIX,p2ptun.qq.com
@@ -76,10 +74,6 @@ DOMAIN-WILDCARD,*pcdn*.youku.com
 DOMAIN-SUFFIX,pcdn.quark.cn
 DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,atm.youku.com
-DOMAIN-SUFFIX,valb.atm.youku.com
-DOMAIN-SUFFIX,valf.atm.youku.com
-DOMAIN-SUFFIX,static.atm.youku.com
-DOMAIN-SUFFIX,valc.atm.youku.com
 DOMAIN-SUFFIX,mobgslb.tbcache.com
 DOMAIN-SUFFIX,antpcdn.com
 DOMAIN-SUFFIX,jomoxc.com
@@ -90,8 +84,6 @@ DOMAIN-SUFFIX,pcdn.volcvideo.com
 DOMAIN-SUFFIX,ib.snssdk.com
 DOMAIN-SUFFIX,is.snssdk.com
 DOMAIN-SUFFIX,flive.douyincdn.com
-DOMAIN-SUFFIX,pull-hs-f5-hot.flive.douyincdn.com
-DOMAIN-SUFFIX,pull-flv-hs-f5-enc.flive.douyincdn.com
 DOMAIN-SUFFIX,push-rtmp-hs-f5-encryption.douyincdn.com
 # 5. 百度系
 DOMAIN-SUFFIX,d.pcs.baidu.com
@@ -253,9 +245,10 @@ DOMAIN-SUFFIX,appsflyer.com
 # 归属未明
 DOMAIN-SUFFIX,qchannel0.com
 # 17. HTTPDNS 服务
+# 腾讯
 DOMAIN-SUFFIX,dns.wechat.com
+# vivo
 DOMAIN-SUFFIX,dns.vivo.com.cn
-DOMAIN-SUFFIX,doh.dns.apple.com
 # 运营商数据收集
 DOMAIN-SUFFIX,dm.wo.com.cn
 DOMAIN-SUFFIX,a.fxltsbl.com
@@ -264,7 +257,6 @@ DOMAIN-SUFFIX,auc.fxltsbl.com
 DOMAIN-SUFFIX,m.fxltsbl.com
 DOMAIN-SUFFIX,zzhc.vnet.cn
 DOMAIN-SUFFIX,typdm.tydevice.com
-#广告或追踪（nextdns）
 # 广告归因 / 统计 / 追踪
 DOMAIN-SUFFIX,dmrtb.com
 DOMAIN-SUFFIX,aiclk.com
@@ -325,9 +317,6 @@ DOMAIN-SUFFIX,api.tw06.xlmc.sec.miui.com
 DOMAIN-SUFFIX,ott.da.mgtv.com
 DOMAIN-SUFFIX,ott2.da.mgtv.com
 DOMAIN-SUFFIX,monitor.music.qq.com
-# 融合自原 Break_Reject.list 与 Loon 本地拦截规则
-IP-CIDR,114.114.114.114/32,no-resolve
-IP-CIDR,114.114.115.115/32,no-resolve
 DOMAIN,data.flurry.com
 DOMAIN,hub5idx.v6.shub.sandai.net
 DOMAIN,hub5emu.v6.shub.sandai.net
@@ -343,10 +332,3 @@ DOMAIN,events.mapbox.com
 DOMAIN,log0-misc-lf.amemv.com
 DOMAIN,log5-misc-lf.amemv.com
 DOMAIN,logbk.amemv.com
-# 其余拦截 IP（已剔除 Block_HTTPDNS.lpx 重复项）
-IP-CIDR,180.76.76.112/32,no-resolve
-IP-CIDR,180.76.76.220/32,no-resolve
-IP-CIDR,202.90.108.13/32,no-resolve
-IP-CIDR,202.90.110.46/32,no-resolve
-IP-CIDR,182.254.116.117/32,no-resolve
-IP-CIDR,182.254.118.119/32,no-resolve
